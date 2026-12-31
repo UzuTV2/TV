@@ -1158,7 +1158,7 @@ http://tvlive.sbs.co.kr/sbsmtvpc/sbsmtv2.stream/playlist.m3u8?token=eyJ0eXAiOiJK
 #EXTINF:-1 group-title="KOREAN" tvg-logo="https://i.postimg.cc/cH8gVQLC/SBSG.jpg",SBS GOLF
 http://tvlive.sbs.co.kr/sbsgolf/sbsgolf2.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE2ODI1NzkwMjAsInBhdGgiOiIvc2JzZ29sZjIuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI5MzIyMGZjNy1lNjk0LTRmZDktOTI0MC01N2Q2OThmMDU0NDQiLCJpYXQiOjE2ODI1NzE4MjB9.Ov7ewFPUd1JudqpeQyXJPxvTJWRtEnKY2u-9RBNkOic
 #EXTINF:-1 group-title="KOREAN" tvg-logo="https://i.postimg.cc/DyhJM4kf/SBSSP.jpg",SBS SPORTS
-http://tvlive.sbs.co.kr/sbsespn/sbsespn2.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE2ODI1NzkwODMsInBhdGgiOiIvc2JzZXNwbjIuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJmMjk0OTI4NS1mNzgyLTRiY2QtYTUzNS0xMmY3YWQwM2UwMGQiLCJpYXQiOjE2ODI1NzE4ODN9.73GHFcdNkcnJS9aWZIeEZ8yBdMmaWfKQ2cRyB246LFs
+http://mnet.x10.mx/koreaiptv/gorealra.php/.m3u8?channelPath=sbsespnpc&streamName=sbsespn2
 #EXTINF:-1 group-title="KOREAN" tvg-logo="https://i.postimg.cc/GhyqrN1q/SBSKP.jpg",THE K-POP 1
 https://ytm2.yuanhsing.cf/TheKPOP.m3u8
 #EXTINF:-1 group-title="KOREAN" tvg-logo="https://i.postimg.cc/GhyqrN1q/SBSKP.jpg",THE K-POP 2
